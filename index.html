@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Glass Login</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Decorative circles -->
+  <div class="circle circle-blue"></div>
+  <div class="circle circle-orange"></div>
+
+  <!-- Glass Login Box -->
+  <div class="box">
+    <form class="content">
+      <h2>Welcome Back</h2>
+      <p>Login to continue to your account</p>
+
+      <div class="input-group">
+        <label for="email" class="sr-only">Email or Username</label>
+        <input type="text" id="email" name="email" placeholder="Email or Username" required autocomplete="username" />
+      </div>
+
+      <div class="input-group">
+        <label for="password" class="sr-only">Password</label>
+        <input type="password" id="password" name="password" placeholder="Password" required autocomplete="current-password" />
+      </div>
+
+      <div class="row">
+        <label class="remember">
+          <input type="checkbox" />
+          <span class="checkmark"></span>
+          Remember me
+        </label>
+        <a href="#" class="forgot">Forgot password?</a>
+      </div>
+
+      <button type="submit">Sign In</button>
+
+      <p class="footer-text">
+        Don’t have an account?
+        <a href="#">Sign up</a>
+      </p>
+    </form>
+  </div>
+
+</body>
+</html>
